@@ -33,19 +33,3 @@ The **Definition of Done (DOD)** is a set of criteria used to determine if a tas
 **Approval**: The task must be approved by stakeholders.
 **Compliance**: The code must follow standards and be integrated into the system without issues.
 
-### Kanban Example:
-## **Company**: TrackFlow Logistics
-**Industry**: Logistics & Freight Transport
-
-## **Project**: Mobile App & Web Interface for:
-* Real-time vehicle tracking via GPS
-
-* Notifications about route changes
-
-* Shipment status for clients
-
-* Reports on delays and fuel stops
-
-## Scrum vs Kanban Comparison:
-* **Scrum**: Structured with defined roles, sprints, and goals.
-* * Kanban: Flexible, focuses on continuous workflow with no fixed iterations.
