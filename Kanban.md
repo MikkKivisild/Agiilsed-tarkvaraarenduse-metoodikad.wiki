@@ -26,10 +26,4 @@ Kanban is a workflow management method that improves process transparency, effic
 ### Definition of Done (DOD)
 The **Definition of Done (DOD)** is a set of criteria used to determine if a task or feature is complete. It ensures clarity and quality.
 
-## Key DOD Aspects:
-**Working Code**: The code must meet requirements and function as expected.
-**Testing**: Code must be thoroughly tested (automated, unit tests, etc.).
-**Documentation**: Code should be documented for clarity.
-**Approval**: The task must be approved by stakeholders.
-**Compliance**: The code must follow standards and be integrated into the system without issues.
 
