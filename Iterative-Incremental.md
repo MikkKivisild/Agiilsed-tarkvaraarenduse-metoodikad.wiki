@@ -7,3 +7,6 @@ Iterative and incremental development is a way of building software that combine
 * **Iterative:**  This means the development is done in repeated cycles. After each cycle a new version of the software is created. These versions are improved based on feedback until the product is done.
 ## Why is iterative and incremental development important?
 Iterative and incremental development is key to Agile because it combines the benefits of both approaches. Incremental development allows developers to make changes early, rather than waiting until the end when time and budget are tight. Iterative development focuses on continuous improvements, leading to higher quality and timely delivery. As CIO.com highlights, short, iterative sprints help teams deliver better products faster.
+
+
+[Source](https://www.wrike.com/project-management-guide/faq/what-is-iterative-incremental-development/)
