@@ -1,4 +1,4 @@
-# Iterative/Incremental
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-xNF5P4F7kSERBcVCI7z0bHoZqPeRkTA5XA&s)# Iterative/Incremental
 ## What is Iterative and Incremental Development?
 Iterative and incremental development is a way of building software that combines two methods: the iterative approach and the incremental approach. It’s commonly used by software developers to help manage and complete projects effectively.
 
