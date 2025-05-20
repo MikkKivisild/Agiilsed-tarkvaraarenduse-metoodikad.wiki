@@ -10,7 +10,7 @@ Waterfall is one of the first software development models modeled after conventi
 6. Operation and deployment
 7. Maintenance
 
-
+![](https://www.techtarget.com/rms/onlineimages/whatis-waterfall_model.png)
 
 
 [Source](https://www.techtarget.com/searchsoftwarequality/definition/waterfall-model)
