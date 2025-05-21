@@ -17,3 +17,6 @@ Dynamic Systems Development Method is an agile methodology created in 1994 to br
 **7.** Communicate continuously and clearly
 
 **8.** Demonstrate control
+
+
+[Source](https://www.agilebusiness.org/business-agility/what-is-dsdm.html)
