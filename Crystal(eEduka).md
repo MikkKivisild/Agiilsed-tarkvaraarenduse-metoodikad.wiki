@@ -26,3 +26,13 @@ Kord nädalas 1-tunnine kohtumine kliendiga (eelnevalt saadame agenda). Kasutame
 * **Pidev õppimine:**
 Paariline programmeerimine (1 praktikant + 1 kogenud arendaja). Igale praktikandile isiklik õppekava Notionis. Reedeti 1-tunnine "teadmiste jagamine" (iga kord erinev teema: testimine, disain jne).
 
+## Millised on 3 suurimat riski Crystal’i rakendamisel selles kontekstis ja kuidas neid vähendada?
+
+**1. Kommunikatsioonikatkestus kaugtöös**
+Lahendus: Kehtestame selged suhtlusreeglid - igapäevased 10-minutilised videokõned ja kohustuslikud igapäevased progressikirjed Slackis. Kasutame ühiseid tööriistu (Miro, Notion) kõikide dokumentide jaoks.
+
+**2. Ebakindlus praktikantide rollides**
+Lahendus: Loome selge ülesannete jaotuse (nt üks testib, teine dokumenteerib) ja määrame igaühele mentori. Igale praktikandile koostame 2-nädalase kohanemisplaani konkreetsete eesmärkidega.
+
+**3. Kliendi ebaühtlane kaasatus**
+lahendus oleks korraldada igale iteratsioonile lühike demo kliendile, millele järgneb selge tagasiside vorm. Kasutame Figma prototüüpe, et näidata progressi visuaalselt.
