@@ -36,3 +36,27 @@ Lahendus oleks luua selge ülesannete jaotuse ja määrata igaühele mentor. Iga
 
 **3. Kliendi ebaühtlane kaasatus**
 Lahendus oleks korraldada igale iteratsioonile lühike demo kliendile, millele järgneb selge tagasiside vorm. Kasutame Figma prototüüpe, et näidata progressi visuaalselt.
+
+## Ajakava ja iteratsioonide plaan
+### Projekt jaguneb 4 iteratsiooniks (igaüks 3-4 nädalat), kokku 16 töönädalat:
+
+**1. Iteratsioon (nädalad 1-4):**
+Eesmärk: Tundide planeerimise põhifunktsionaalsus (kalender, tunniplaanide loomine)
+Tagasiside: Kliendiga nädalased kohtumised + disainiprototüüpide ülevaatamine Figmas
+
+**2. Iteratsioon (nädalad 5-8):**
+Eesmärk: Õppematerjalide jagamise süsteem (failid, lingid, kategooriad)
+Tagasiside: Testija esitab bugiraporti + kliendiga demo rakenduse osalisest versioonist
+
+**3. Iteratsioon (nädalad 9-12):**
+Eesmärk: Õpilaste arengu jälgimise tööriistad (hinded, märkmed, aruanded)
+Tagasiside: Lühike kasutajakogemuse uuring 3-5 õpetajaga
+
+**4. Iteratsioon (nädalad 13-16):**
+Eesmärk: Lõplik integreerimine (mobiili ja veebi sünk), turvalisuse parandused
+Tagasiside: Kliendi lõppdemo + meeskonna retrospektiiv
+
+**Tagasiside kogumine:**
+Iga iteratsiooni lõpus kliendiga 1-tunnine arutelu
+Igapäevased meeskonnapäevikud Notionis
+Anonüümne tagasisidevorm praktikantidele
