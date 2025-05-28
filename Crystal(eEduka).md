@@ -29,10 +29,10 @@ Paariline programmeerimine (1 praktikant + 1 kogenud arendaja). Igale praktikand
 ## Millised on 3 suurimat riski Crystal’i rakendamisel selles kontekstis ja kuidas neid vähendada?
 
 **1. Kommunikatsioonikatkestus kaugtöös**
-Lahendus: Kehtestame selged suhtlusreeglid - igapäevased 10-minutilised videokõned ja kohustuslikud igapäevased progressikirjed Slackis. Kasutame ühiseid tööriistu (Miro, Notion) kõikide dokumentide jaoks.
+Lahendus olsk kehtestada selged suhtlusreeglid ehk igapäevased 10-minutilised videokõned ja kohustuslikud igapäevased progressikirjed. Kasutada ühiseid tööriistu kõikide dokumentide jaoks.
 
 **2. Ebakindlus praktikantide rollides**
-Lahendus: Loome selge ülesannete jaotuse (nt üks testib, teine dokumenteerib) ja määrame igaühele mentori. Igale praktikandile koostame 2-nädalase kohanemisplaani konkreetsete eesmärkidega.
+Lahendus oleks luua selge ülesannete jaotuse ja määrata igaühele mentor. Igale praktikandile koostada 2-nädalase kohanemisplaani konkreetsete eesmärkidega.
 
 **3. Kliendi ebaühtlane kaasatus**
-lahendus oleks korraldada igale iteratsioonile lühike demo kliendile, millele järgneb selge tagasiside vorm. Kasutame Figma prototüüpe, et näidata progressi visuaalselt.
+Lahendus oleks korraldada igale iteratsioonile lühike demo kliendile, millele järgneb selge tagasiside vorm. Kasutame Figma prototüüpe, et näidata progressi visuaalselt.
