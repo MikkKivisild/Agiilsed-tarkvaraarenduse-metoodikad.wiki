@@ -80,3 +80,7 @@ Anonüümne tagasisidevorm praktikantidele
 | **Osmootne kommunikatsioon** | Igapäevased 15-minutilised videokõned, ühised tööriistad (Notion, Miro) |
 | **Reflektiivne täiustus** | Meeskonna retrospektiivid pärast iga iteratsiooni |
 | **Pidev õppimine** | Nädalased "teadmiste jagamise" sessioonid meeskonnale |
+![image](https://github.com/user-attachments/assets/aa1465e0-8d59-4260-bf55-4c70da3d28f5)
+
+
+
