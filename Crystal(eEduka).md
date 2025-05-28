@@ -10,8 +10,19 @@ Jah ma ütleks Crystal on hea selle projekti jaoks, sest see pakub paindlikkust,
 ## 2. Millist Crystal “värvi” varianti kasutaksid ja miks?
 Ma Ütleks hea valik on Crystal Yellow kuna liikmeid on 10 ning see lubaks struktureeritud kui ka paidlikku protsessi ja ei ole nii range kui näiteks Crystal Orange seega Yellow aitab kaasa ka algajaid. Kasutus on siis selline: kaasatakse reaalsete kasutajate tagasiside ja automaattestid.
 
-3.
+## 3 .Kuidas kohandaksid järgmisi Crystal-elemente sellele olukorrale?
+* Osmootne kommunikatsioon:
+Kaugtöös hoidkem suhtlust lihtsa ja asünkroonsega. Iga hommik 10-minutiline videokõne (Zoom) edusammude kohta. Kasutame Slacki eraldi kanaleid (nt #disain, #bugid) ja ühist Miro tahvlit dokumentatsiooniks. Igapäevane kirjalik kokkuvõte kanalis #tänane-progress.
 
+* Isiklik turvalisus:
+Loome turvalise keskkonna: iga kolmapäev anonüümne "muredeposti" vorm tagasisideks. Retrospektiividel keelame fraasid nagu "sa ei..." ja räägime "me võiksime...". Praktikantidele määrame mentorid, kes vastavad nende küsimustele eraldi Slacki kanalis #küsi-julgelt.
 
+* Iteratiivne arendus:
+4 iteratsiooni (3 nädalat igaüks): 1) Tundide planeerimine 2) Materjalide jagamine 3) Õpilaste jälgimine 4) Mobiili-veebi sünk. Iga iteratsioon lõpeb demoga kliendile ja 1-päevase "puhastusega" (bugide parandus).
 
+* Kliendi kaasamine:
+Kord nädalas 1-tunnine kohtumine kliendiga (eelnevalt saadame agenda). Kasutame Figma prototüüpe ja Notioni dokumente, et näidata progressi. Iga iteratsiooni lõpus lühike demo (max 20 minutit) + 10 minutit tagasisidet.
+
+* Pidev õppimine:
+Paariline programmeerimine (1 praktikant + 1 kogenud arendaja). Igale praktikandile isiklik õppekava Notionis. Reedeti 1-tunnine "teadmiste jagamine" (iga kord erinev teema: testimine, disain jne).
 
