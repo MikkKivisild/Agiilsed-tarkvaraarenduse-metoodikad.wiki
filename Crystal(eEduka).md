@@ -60,3 +60,23 @@ Tagasiside: Kliendi lõppdemo + meeskonna retrospektiiv
 Iga iteratsiooni lõpus kliendiga 1-tunnine arutelu
 Igapäevased meeskonnapäevikud Notionis
 Anonüümne tagasisidevorm praktikantidele
+
+## Tööjaotus ja rollid meeskonnas
+
+| Roll | Ülesanded projektis | Crystal’i põhimõtte tugi | Märkused |
+|------|-----------|-----------------------------|----------|
+| **Praktikant** | Funktsionaalsuse testimine, kasutusjuhendite koostamine | Pidev õppimine, isiklik turvalisus | Vajab mentorit, osaleb paarilisel programmeerimisel |
+| **Disainer** | UI/UX prototüüpide loomine Figmas, kasutajate tagasiside kogumine | Osmootne kommunikatsioon (tihe koostöö arendajatega) | Osaleb igapäevastel standup koosolekutel |
+| **Arendaja** | Funktsionaalsuste implementeerimine, vigade parandamine | Sage tarnimine (uuendused iga 2 nädala tagant) | Töötab paarides praktikantidega |
+| **Testija** | Teststsenaariumite koostamine, vigade dokumenteerimine | Reflektiivne täiustus (iteratiivne testimine) | Tihe koostöö praktikantidega |
+| **Projektijuht** | Meeskonna koordineerimine, suhtlemine kliendiga | Osmootne kommunikatsioon, isiklik turvalisus | Korraldab retrospektiive |
+
+## Crystal-põhimõtete realiseerumine sinu projektis
+
+| Crystal omadus | Kuidas see ilmneb projektis? |
+|------------------|-----------------------|
+| **Sage tarnimine** | MVP uuendused testijatele ja kliendile iga 2 nädala tagant |
+| **Isiklik turvalisus** | Anonüümsed tagasiside vormid, praktikantide mentorlus |
+| **Osmootne kommunikatsioon** | Igapäevased 15-minutilised videokõned, ühised tööriistad (Notion, Miro) |
+| **Reflektiivne täiustus** | Meeskonna retrospektiivid pärast iga iteratsiooni |
+| **Pidev õppimine** | Nädalased "teadmiste jagamise" sessioonid meeskonnale |
